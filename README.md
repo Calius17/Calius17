@@ -2,33 +2,20 @@
 
 <img src="https://media1.tenor.com/m/asJFBWDay04AAAAd/anime-aesthetic.gif" width="100%" height="210px" alt="" />
 
-<table>
-<tr>
-<td width="42%" align="center" valign="middle">
+<br/>
 
-<img src="assets/name.svg" width="100%" alt="Tanvin Adnan Turag" />
+<img src="assets/name.svg" width="320" align="absmiddle" alt="Tanvin Adnan Turag" />
+<img src="https://github-readme-stats.vercel.app/api?username=Calius17&show_icons=true&hide_rank=true&include_all_commits=true&hide_title=true&hide=issues,contribs&line_height=24&card_width=240&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=10" width="240" align="absmiddle" alt="stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Calius17&layout=compact&langs_count=5&hide_title=true&card_width=240&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&text_color=b9a9d6&border_radius=10" width="240" align="absmiddle" alt="top languages" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&pause=1800&color=F4C6D7&center=true&vCenter=true&width=300&lines=AI+Engineer;Full-Stack+Developer;Software+Architecture;quiet+nights%2C+warm+code;lofi+on%2C+terminal+open" alt="typing" />
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&pause=1800&color=F4C6D7&center=true&vCenter=true&width=420&height=30&lines=AI+Engineer;Full-Stack+Developer;Software+Architecture;quiet+nights%2C+warm+code;lofi+on%2C+terminal+open" alt="typing" />
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=Calius17&label=visitors&color=6b3f6e&style=flat-square" alt="visitors" />
 <img src="https://img.shields.io/github/followers/Calius17?style=flat-square&color=2d2250&labelColor=14152e&logo=github&logoColor=f4c6d7" alt="followers" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=Calius17&background=14152E&border=2D2250&stroke=2D2250&ring=F4C6D7&fire=F4C6D7&currStreakNum=F4C6D7&sideNums=B9A9D6&currStreakLabel=F4C6D7&sideLabels=B9A9D6&dates=8A7FB0&border_radius=12" width="100%" alt="streak" />
-
-</td>
-<td width="58%" align="center" valign="middle">
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Calius17&show_icons=true&hide_rank=true&include_all_commits=true&custom_title=Calius17%27s%20stats&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12" alt="stats" />
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Calius17&layout=compact&langs_count=6&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&text_color=b9a9d6&border_radius=12" alt="top languages" />
-
-</td>
-</tr>
-</table>
 
 </div>
 
@@ -45,10 +32,10 @@ location   Dhaka, Bangladesh
 
 <div align="center">
 
-<a href="https://github.com/Calius17/Movie-Orbit"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=Movie-Orbit&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12" alt="Movie-Orbit" /></a>
-<a href="https://github.com/Calius17/ewu-ai-assistant"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=ewu-ai-assistant&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12" alt="ewu-ai-assistant" /></a>
-<a href="https://github.com/Calius17/movie-tracker"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=movie-tracker&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12" alt="movie-tracker" /></a>
-<a href="https://github.com/Calius17/Dualkey"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=Dualkey&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12" alt="Dualkey" /></a>
+<a href="https://github.com/Calius17/Movie-Orbit"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=Movie-Orbit&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=10" alt="Movie-Orbit" /></a>
+<a href="https://github.com/Calius17/ewu-ai-assistant"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=ewu-ai-assistant&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=10" alt="ewu-ai-assistant" /></a>
+<a href="https://github.com/Calius17/movie-tracker"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=movie-tracker&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=10" alt="movie-tracker" /></a>
+<a href="https://github.com/Calius17/Dualkey"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=Dualkey&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=10" alt="Dualkey" /></a>
 
 </div>
 
@@ -56,7 +43,7 @@ location   Dhaka, Bangladesh
 
 <div align="center">
 
-<a href="https://github.com/Calius17"><img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Calius17&bg_color=14152e&title_color=f4c6d7&line=b9a9d6&point=ffffff&area_color=6b3f6e&area=true&hide_border=true&hide_title=true&radius=12" alt="Calius17's GitHub activity graph" /></a>
+<a href="https://github.com/Calius17"><img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Calius17&bg_color=14152e&title_color=f4c6d7&line=b9a9d6&point=ffffff&area_color=6b3f6e&area=true&hide_border=true&hide_title=true&height=200" alt="Calius17's GitHub activity graph" /></a>
 
 </div>
 
@@ -66,11 +53,7 @@ location   Dhaka, Bangladesh
 
 <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,tailwind,html,css,git,github,linux,vscode,postman,figma&theme=dark" alt="tools" />
 
-</div>
-
-<div align="center">
-
-<br/>
+<br/><br/>
 
 [![Spotify](https://img.shields.io/badge/▶_play_my_vibe-2d2250?style=flat-square&logo=spotify&logoColor=f4c6d7)](https://open.spotify.com/)
 [![YouTube](https://img.shields.io/badge/▶_late_night_lofi-2d2250?style=flat-square&logo=youtube&logoColor=f4c6d7)](https://www.youtube.com/)
