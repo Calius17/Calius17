@@ -93,9 +93,9 @@ location   Dhaka, Bangladesh
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-2d2250?style=for-the-badge&logo=linkedin&logoColor=f4c6d7)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
+[![LinkedIn](https://img.shields.io/badge/linkedin-2d2250?style=for-the-badge&logo=linkedin&logoColor=f4c6d7)](https://www.linkedin.com/in/taturag/)
 [![GitHub](https://img.shields.io/badge/github-2d2250?style=for-the-badge&logo=github&logoColor=f4c6d7)](https://github.com/Calius17)
-[![Mail](https://img.shields.io/badge/mail-2d2250?style=for-the-badge&logo=gmail&logoColor=f4c6d7)](mailto:YOUR_EMAIL)
+[![Mail](https://img.shields.io/badge/mail-2d2250?style=for-the-badge&logo=gmail&logoColor=f4c6d7)](mailto:turag17@gmail.com)
 
 <br/>
 
