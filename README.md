@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://media1.tenor.com/m/asJFBWDay04AAAAd/anime-aesthetic.gif" width="100%" alt="" />
+<img src="https://media1.tenor.com/m/asJFBWDay04AAAAd/anime-aesthetic.gif" width="100%" height ="170px" alt="" />
 
-<img src="assets/name.svg" width="100%" alt="Tanvin Adnan Turag" />
+<img src="assets/name.svg" width="100%" height ="140px" alt="Tanvin Adnan Turag" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&pause=1800&color=F4C6D7&center=true&vCenter=true&width=520&lines=AI+Engineer;Full-Stack+Developer;Software+Architecture;quiet+nights%2C+warm+code;lofi+on%2C+terminal+open" alt="typing" />
 
@@ -72,7 +72,7 @@ location   Dhaka, Bangladesh
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Calius17&bg_color=14152e&color=f4c6d7&line=b9a9d6&point=ffffff&area=true&area_color=6b3f6e&hide_border=true&title_color=f4c6d7" alt="contribution graph" width="100%" />
+[![Calius17's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Calius17&bg_color=14152e&title_color=f4c6d7&line=b9a9d6&point=ffffff&area_color=6b3f6e&area=true&hide_border=true&hide_title=true)](https://github.com/ashutosh00710/github-readme-activity-graph)<img src="https://github-readme-activity-graph.vercel.app/graph?username=Calius17&bg_color=14152e&color=f4c6d7&line=b9a9d6&point=ffffff&area=true&area_color=6b3f6e&hide_border=true&title_color=f4c6d7" alt="contribution graph" width="100%" />
 
 </div>
 
