@@ -20,10 +20,9 @@
 
 ```
 name       Tanvin Adnan Turag
-alias      Calius17
+alias      CaliuS
 role       AI Engineer · Full-Stack Dev · Software Architecture
 location   Dhaka, Bangladesh
-after dark anime, lofi, and a terminal that never closes
 ```
 
 <br/>
