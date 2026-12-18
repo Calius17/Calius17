@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://media1.tenor.com/m/asJFBWDay04AAAAd/anime-aesthetic.gif" width="100%" height ="170px" alt="" />
+<img src="https://media1.tenor.com/m/asJFBWDay04AAAAd/anime-aesthetic.gif" width="100%" height ="200px" alt="" />
 
-<img src="assets/name.svg" width="100%" height ="140px" alt="Tanvin Adnan Turag" />
+<img src="assets/name.svg" width="100%" height ="120px" alt="Tanvin Adnan Turag" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&pause=1800&color=F4C6D7&center=true&vCenter=true&width=520&lines=AI+Engineer;Full-Stack+Developer;Software+Architecture;quiet+nights%2C+warm+code;lofi+on%2C+terminal+open" alt="typing" />
 
