@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://media1.tenor.com/m/asJFBWDay04AAAAd/anime-aesthetic.gif" width="640" alt="" />
+<img src="https://media1.tenor.com/m/asJFBWDay04AAAAd/anime-aesthetic.gif" width="100%" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14152e,50:2d2250,100:6b3f6e&height=100&section=header&text=Calius17&fontSize=42&fontColor=f4c6d7&fontAlignY=55&animation=fadeIn" width="640" alt="" />
+<img src="assets/name.svg" width="100%" alt="Tanvin Adnan Turag" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&pause=1800&color=F4C6D7&center=true&vCenter=true&width=520&lines=AI+Engineer;Full-Stack+Developer;Software+Architecture;quiet+nights%2C+warm+code;lofi+on%2C+terminal+open" alt="typing" />
 
@@ -102,6 +102,5 @@ after dark anime, lofi, and a terminal that never closes
 
 <sub>thanks for stopping by ✦</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6b3f6e,50:2d2250,100:14152e&height=60&section=footer" width="640" alt="" />
 
 </div>
