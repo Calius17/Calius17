@@ -11,7 +11,7 @@
       <br/>
       <img src="assets/name.svg" width="520" alt="Tanvin Adnan Turag" />
       <br/>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&pause=1800&color=F4C6D7&center=true&vCenter=true&width=520&height=30&lines=AI+Engineer;Full-Stack+Developer;Software+Architecture;quiet+nights%2C+warm+code;lofi+on%2C+terminal+open" alt="typing" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&pause=1800&color=F4C6D7&center=true&vCenter=true&width=520&height=30&lines=AI+Engineer;Full-Stack+Developer;Software+Architecture" alt="typing" />
       <br/>
       <img src="https://komarev.com/ghpvc/?username=Calius17&label=visitors&color=6b3f6e&style=flat-square" alt="visitors" />
       <img src="https://img.shields.io/github/followers/Calius17?style=flat-square&color=2d2250&labelColor=14152e&logo=github&logoColor=f4c6d7" alt="followers" />
