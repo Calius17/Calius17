@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://media1.tenor.com/m/asJFBWDay04AAAAd/anime-aesthetic.gif" width="90%" height="210px" alt="" />
+<img src="https://media1.tenor.com/m/asJFBWDay04AAAAd/anime-aesthetic.gif" width="94%" height="210px" alt="" />
 
 <br/>
 
