@@ -50,7 +50,6 @@ location   Dhaka, Bangladesh
 
 <a href="https://github.com/Calius17/Movie-Orbit"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=Movie-Orbit&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12" alt="Movie-Orbit" /></a>
 <a href="https://github.com/Calius17/ewu-ai-assistant"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=ewu-ai-assistant&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12" alt="ewu-ai-assistant" /></a>
-<a href="https://github.com/Calius17/movie-tracker"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=movie-tracker&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12" alt="movie-tracker" /></a>
 <a href="https://github.com/Calius17/Dualkey"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=Dualkey&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12" alt="Dualkey" /></a>
 
 </div>
