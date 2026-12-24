@@ -79,6 +79,6 @@ location   Dhaka, Bangladesh
 [![GitHub](https://img.shields.io/badge/github-2d2250?style=flat-square&logo=github&logoColor=f4c6d7)](https://github.com/Calius17)
 [![Mail](https://img.shields.io/badge/mail-2d2250?style=flat-square&logo=gmail&logoColor=f4c6d7)](mailto:turag17@gmail.com)
 
-<sub>thanks for stopping by ✦</sub>
+<sub>thanks for stopping by! ✦</sub>
 
 </div>
