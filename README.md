@@ -22,13 +22,13 @@
   <!-- ROW 2 · three stat cells (every card is generated at 300x~170 and shown at the same width) -->
   <tr>
     <td width="33%" align="center" valign="middle">
-      <img src="https://streak-stats.demolab.com?user=Calius17&card_width=300&card_height=170&background=14152E&hide_border=true&stroke=2D2250&ring=F4C6D7&fire=F4C6D7&currStreakNum=F4C6D7&sideNums=B9A9D6&currStreakLabel=F4C6D7&sideLabels=B9A9D6&dates=8A7FB0&border_radius=12&v=2" width="240" alt="streak" />
+      <img src="https://streak-stats.demolab.com?user=Calius17&card_width=300&card_height=170&background=14152E&hide_border=true&stroke=2D2250&ring=F4C6D7&fire=F4C6D7&currStreakNum=F4C6D7&sideNums=B9A9D6&currStreakLabel=F4C6D7&sideLabels=B9A9D6&dates=8A7FB0&border_radius=12&v=3" width="240" alt="streak" />
     </td>
     <td width="34%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=Calius17&show_icons=true&hide_rank=true&hide=stars,issues,contribs&include_all_commits=true&custom_title=GitHub%20Stats&card_width=300&line_height=42&bg_color=14152e&hide_border=true&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12" width="240" alt="stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Calius17&show_icons=true&hide_rank=true&hide=stars,issues,contribs&include_all_commits=true&custom_title=GitHub%20Stats&card_width=300&line_height=42&bg_color=14152e&hide_border=true&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12&cache_seconds=21600" width="240" alt="stats" />
     </td>
     <td width="33%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Calius17&layout=compact&langs_count=6&card_width=300&bg_color=14152e&hide_border=true&title_color=f4c6d7&text_color=b9a9d6&border_radius=12" width="240" alt="top languages" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Calius17&layout=compact&langs_count=6&card_width=300&bg_color=14152e&hide_border=true&title_color=f4c6d7&text_color=b9a9d6&border_radius=12&cache_seconds=21600" width="240" alt="top languages" />
     </td>
   </tr>
 </table>
@@ -48,9 +48,9 @@ location   Dhaka, Bangladesh
 
 <div align="center">
 
-<a href="https://github.com/Calius17/Movie-Orbit"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=Movie-Orbit&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12" alt="Movie-Orbit" /></a>
-<a href="https://github.com/Calius17/ewu-ai-assistant"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=ewu-ai-assistant&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12" alt="ewu-ai-assistant" /></a>
-<a href="https://github.com/Calius17/Dualkey"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=Dualkey&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12" alt="Dualkey" /></a>
+<a href="https://github.com/Calius17/Movie-Orbit"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=Movie-Orbit&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12&cache_seconds=21600" alt="Movie-Orbit" /></a>
+<a href="https://github.com/Calius17/ewu-ai-assistant"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=ewu-ai-assistant&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12&cache_seconds=21600" alt="ewu-ai-assistant" /></a>
+<a href="https://github.com/Calius17/Dualkey"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Calius17&repo=Dualkey&bg_color=14152e&border_color=2d2250&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12&cache_seconds=21600" alt="Dualkey" /></a>
 
 </div>
 
@@ -58,7 +58,7 @@ location   Dhaka, Bangladesh
 
 <div align="center">
 
-<a href="https://github.com/Calius17"><img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Calius17&bg_color=14152e&title_color=f4c6d7&line=b9a9d6&point=ffffff&area_color=6b3f6e&area=true&hide_border=true&hide_title=true&radius=12&v=2" alt="Calius17's GitHub activity graph" /></a>
+<a href="https://github.com/Calius17"><img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Calius17&bg_color=14152e&title_color=f4c6d7&line=b9a9d6&point=ffffff&area_color=6b3f6e&area=true&hide_border=true&hide_title=true&radius=12&v=3" alt="Calius17's GitHub activity graph" /></a>
 
 </div>
 
