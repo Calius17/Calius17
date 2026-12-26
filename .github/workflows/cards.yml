@@ -15,13 +15,6 @@ jobs:
       - uses: actions/checkout@v6
       - uses: stats-organization/github-readme-stats-action@v2
         with:
-          card: stats
-          options: "username=Calius17&show_icons=true&hide_rank=true&hide=stars,issues,contribs&include_all_commits=true&custom_title=GitHub%20Stats&card_width=300&line_height=42&bg_color=14152e&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12&hide_border=true"
-          path: profile/stats.svg
-          token: ${{ secrets.STATS_TOKEN }}
-          fail_on_error: true
-      - uses: stats-organization/github-readme-stats-action@v2
-        with:
           card: top-langs
           options: "username=Calius17&layout=compact&langs_count=6&card_width=300&bg_color=14152e&title_color=f4c6d7&icon_color=f4c6d7&text_color=b9a9d6&border_radius=12&hide_border=true"
           path: profile/top-langs.svg
@@ -48,6 +41,11 @@ jobs:
           path: profile/pin-ewu-ai-assistant.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
+      - uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: "user=Calius17&timezone=Asia/Dhaka&card_width=300&card_height=170&background=14152E&hide_border=true&stroke=2D2250&ring=F4C6D7&fire=F4C6D7&currStreakNum=F4C6D7&sideNums=B9A9D6&currStreakLabel=F4C6D7&sideLabels=B9A9D6&dates=8A7FB0&border_radius=12&disable_animations=true"
+          path: profile/streak.svg
+          token: ${{ secrets.STATS_TOKEN }}
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
