@@ -43,7 +43,7 @@ jobs:
           fail_on_error: true
       - uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: "user=Calius17&timezone=Asia/Dhaka&card_width=300&card_height=170&background=14152E&hide_border=true&stroke=2D2250&ring=F4C6D7&fire=F4C6D7&currStreakNum=F4C6D7&sideNums=B9A9D6&currStreakLabel=F4C6D7&sideLabels=B9A9D6&dates=8A7FB0&border_radius=12&disable_animations=true"
+          options: "user=Calius17&timezone=Asia/Dhaka&card_width=300&card_height=165&background=14152E&hide_border=true&stroke=2D2250&ring=F4C6D7&fire=F4C6D7&currStreakNum=F4C6D7&sideNums=B9A9D6&currStreakLabel=F4C6D7&sideLabels=B9A9D6&dates=8A7FB0&border_radius=12&disable_animations=true"
           path: profile/streak.svg
           token: ${{ secrets.STATS_TOKEN }}
       - name: Commit cards
