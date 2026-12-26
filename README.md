@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://media1.tenor.com/m/asJFBWDay04AAAAd/anime-aesthetic.gif" width="99%" alt="" />
+<img src="https://media1.tenor.com/m/asJFBWDay04AAAAd/anime-aesthetic.gif" width="604" height="150" alt="" />
 
 <br/>
 
@@ -12,8 +12,8 @@
 <img src="https://img.shields.io/github/followers/Calius17?style=flat-square&color=2d2250&labelColor=14152e&logo=github&logoColor=f4c6d7" alt="followers" />
 <br/><br/>
 
-<img src="profile/streak.svg" width="49%" alt="streak" />
-<img src="profile/top-langs.svg" width="49%" alt="top languages" />
+<img src="profile/streak.svg" width="300" alt="streak" />
+<img src="profile/top-langs.svg" width="300" alt="top languages" />
 
 </div>
 
