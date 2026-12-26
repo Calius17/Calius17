@@ -7,7 +7,7 @@
 <table width="100%">
   <!-- ROW 1 · name, centered across the full table -->
   <tr>
-    <td colspan="3" align="center" valign="middle">
+    <td colspan="2" align="center" valign="middle">
       <br/>
       <img src="assets/name.svg" width="520" alt="Tanvin Adnan Turag" />
       <br/>
@@ -19,16 +19,13 @@
     </td>
   </tr>
 
-  <!-- ROW 2 · three stat cells (every card is generated at 300x~170 and shown at the same width) -->
+  <!-- ROW 2 · streak and top languages -->
   <tr>
-    <td width="33%" align="center" valign="middle">
-      <img src="https://streak-stats.demolab.com?user=Calius17&card_width=300&card_height=170&background=14152E&hide_border=true&stroke=2D2250&ring=F4C6D7&fire=F4C6D7&currStreakNum=F4C6D7&sideNums=B9A9D6&currStreakLabel=F4C6D7&sideLabels=B9A9D6&dates=8A7FB0&border_radius=12&v=3" width="240" alt="streak" />
+    <td width="50%" align="center" valign="middle">
+      <img src="profile/streak.svg" width="300" alt="streak" />
     </td>
-    <td width="34%" align="center" valign="middle">
-      <img src="profile/stats.svg" width="240" alt="stats" />
-    </td>
-    <td width="33%" align="center" valign="middle">
-      <img src="profile/top-langs.svg" width="240" alt="top languages" />
+    <td width="50%" align="center" valign="middle">
+      <img src="profile/top-langs.svg" width="300" alt="top languages" />
     </td>
   </tr>
 </table>
