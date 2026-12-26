@@ -1,34 +1,19 @@
 <div align="center">
 
-<img src="https://media1.tenor.com/m/asJFBWDay04AAAAd/anime-aesthetic.gif" width="95%" height="210px" alt="" />
+<img src="https://media1.tenor.com/m/asJFBWDay04AAAAd/anime-aesthetic.gif" width="99%" alt="" />
 
 <br/>
 
-<table width="100%">
-  <!-- ROW 1 · name, centered across the full table -->
-  <tr>
-    <td colspan="2" align="center" valign="middle">
-      <br/>
-      <img src="assets/name.svg" width="520" alt="Tanvin Adnan Turag" />
-      <br/>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&pause=1800&color=F4C6D7&center=true&vCenter=true&width=520&height=30&lines=AI+Engineer;Software+Engineer;Full-Stack+%26+Backend;Applied+AI" alt="typing" />
-      <br/>
-      <img src="https://komarev.com/ghpvc/?username=Calius17&label=visitors&color=6b3f6e&style=flat-square" alt="visitors" />
-      <img src="https://img.shields.io/github/followers/Calius17?style=flat-square&color=2d2250&labelColor=14152e&logo=github&logoColor=f4c6d7" alt="followers" />
-      <br/><br/>
-    </td>
-  </tr>
+<img src="assets/name.svg" width="520" alt="Tanvin Adnan Turag" />
+<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&pause=1800&color=F4C6D7&center=true&vCenter=true&width=520&height=30&lines=AI+Engineer;Software+Engineer;Full-Stack+%26+Backend;Applied+AI" alt="typing" />
+<br/>
+<img src="https://komarev.com/ghpvc/?username=Calius17&label=visitors&color=6b3f6e&style=flat-square" alt="visitors" />
+<img src="https://img.shields.io/github/followers/Calius17?style=flat-square&color=2d2250&labelColor=14152e&logo=github&logoColor=f4c6d7" alt="followers" />
+<br/><br/>
 
-  <!-- ROW 2 · streak and top languages -->
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img src="profile/streak.svg" width="300" alt="streak" />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img src="profile/top-langs.svg" width="300" alt="top languages" />
-    </td>
-  </tr>
-</table>
+<img src="profile/streak.svg" width="49%" alt="streak" />
+<img src="profile/top-langs.svg" width="49%" alt="top languages" />
 
 </div>
 
