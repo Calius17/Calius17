@@ -42,7 +42,7 @@ location   Dhaka, Bangladesh
 
 <a href="https://github.com/Calius17/invoiceproof"><img width="49%" src="profile/project-1.svg" alt="InvoiceProof: AI document intelligence for invoices and receipts: OCR, exact math checks, duplicate detection and human review." /></a>
 <a href="https://github.com/Calius17/Dualkey"><img width="49%" src="profile/project-2.svg" alt="DualKey: Two-person payment approval demo against voice-clone fraud, with TOTP and a hash-chained audit log." /></a>
-<a href="https://github.com/Calius17/Porfolio"><img width="49%" src="profile/project-3.svg" alt="Portfolio: My portfolio at taturag.me: a Japanese sea shrine with a day and night cycle, built with Astro." /></a>
+<a href="https://github.com/Calius17/Portfolio"><img width="49%" src="profile/project-3.svg" alt="Portfolio: My portfolio at taturag.me: a Japanese sea shrine with a day and night cycle, built with Astro." /></a>
 <a href="https://github.com/Calius17/Movie-Orbit"><img width="49%" src="profile/project-4.svg" alt="Movie-Orbit: Movie tracker with reviews, recommendations, viewing analytics and real-time watch parties." /></a>
 
 <sub>▶ <a href="https://drive.google.com/file/d/11mVdCYch2aT3KEKl3cPb-43QYe-9C2nT/view">InvoiceProof demo video</a></sub>
