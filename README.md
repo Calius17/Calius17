@@ -10,10 +10,6 @@
 <br/>
 <img src="https://komarev.com/ghpvc/?username=Calius17&label=visitors&color=6b3f6e&style=flat-square" alt="visitors" />
 <img src="https://img.shields.io/github/followers/Calius17?style=flat-square&color=2d2250&labelColor=14152e&logo=github&logoColor=f4c6d7" alt="followers" />
-<br/><br/>
-
-<img src="profile/streak.svg" width="300" alt="streak" />
-<img src="profile/top-langs.svg" width="300" alt="top languages" />
 
 </div>
 
@@ -35,49 +31,32 @@ location   Dhaka, Bangladesh
 
 <div align="center">
 
-**languages**<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,py,cpp,java,rust,html,css&theme=dark" alt="ts,js,py,cpp,java,rust,html,css" />
-
-**frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,vite&theme=dark" alt="react,nextjs,redux,tailwind,materialui,vite" />
-
-**backend & data**<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,flask,postgres,redis,supabase,prisma,mongodb,sqlite&theme=dark" alt="fastapi,nodejs,express,flask,postgres,redis,supabase,prisma,mongodb,sqlite" />
-
-**cloud, tools & AI**<br/>
-<img src="https://skillicons.dev/icons?i=docker,nginx,aws,vercel,linux,git,githubactions,opencv,sklearn,vitest&theme=dark" alt="docker,nginx,aws,vercel,linux,git,githubactions,opencv,sklearn,vitest" />
-
-<sub>also: SQL · SQLAlchemy · pgvector · RQ · Tesseract OCR · RAG · Gemini, Claude & OpenAI APIs · Oracle Cloud · pytest · Playwright · RBAC · TOTP/MFA</sub>
+<img width="100%" src="profile/stack.svg" alt="Tech stack: TypeScript, Python, C++, Java, Rust, React, Next.js, FastAPI, Node.js, PostgreSQL, Redis, Gemini API, Docker, AWS and more" />
 
 </div>
 
 ## ✦ projects
 
-**[invoiceproof](https://github.com/Calius17/invoiceproof)** · AI document intelligence for invoices and receipts: OCR and Gemini extraction, exact arithmetic checks, duplicate detection, hybrid search and human review. 99.81% header-field accuracy on a synthetic evaluation set.
-`Python` `FastAPI` `PostgreSQL/pgvector` `Redis` `React` `Docker`
-
-**[DualKey](https://github.com/Calius17/Dualkey)** · two-person approval demo against AI voice-clone payment fraud, with TOTP, signed single-use tokens, anomaly flags and a hash-chained audit log.
-`Python` `Flask` `scikit-learn` `pytest`
-
-**[Movie Orbit](https://github.com/Calius17/Movie-Orbit)** · movie tracker with reviews, recommendations, viewing analytics and real-time watch parties.
-`Next.js` `TypeScript` `Supabase` `Tailwind CSS`
-
-**[EWU AI Assistant](https://github.com/Calius17/ewu-ai-assistant)** · helps students explore programs, tuition and scholarships in Bengali, Banglish and English. [Live](https://ewu-ai-assistant.vercel.app)
-`React` `TypeScript` `Express` `Gemini API`
-
+<!-- projects:start -->
 <div align="center">
 
-<a href="https://github.com/Calius17/Dualkey"><img width="49%" src="profile/pin-Dualkey.svg" alt="Dualkey" /></a>
-<a href="https://github.com/Calius17/Movie-Orbit"><img width="49%" src="profile/pin-Movie-Orbit.svg" alt="Movie-Orbit" /></a>
-<a href="https://github.com/Calius17/ewu-ai-assistant"><img width="49%" src="profile/pin-ewu-ai-assistant.svg" alt="ewu-ai-assistant" /></a>
+<a href="https://github.com/Calius17/invoiceproof"><img width="49%" src="profile/project-1.svg" alt="InvoiceProof: AI document intelligence for invoices and receipts: OCR, exact math checks, duplicate detection and human review." /></a>
+<a href="https://github.com/Calius17/Dualkey"><img width="49%" src="profile/project-2.svg" alt="DualKey: Two-person payment approval demo against voice-clone fraud, with TOTP and a hash-chained audit log." /></a>
+<a href="https://github.com/Calius17/Porfolio"><img width="49%" src="profile/project-3.svg" alt="Portfolio: My portfolio at taturag.me: a Japanese sea shrine with a day and night cycle, built with Astro." /></a>
+<a href="https://github.com/Calius17/Movie-Orbit"><img width="49%" src="profile/project-4.svg" alt="Movie-Orbit: Movie tracker with reviews, recommendations, viewing analytics and real-time watch parties." /></a>
+
+<sub>▶ <a href="https://drive.google.com/file/d/11mVdCYch2aT3KEKl3cPb-43QYe-9C2nT/view">InvoiceProof demo video</a></sub>
 
 </div>
+<!-- projects:end -->
 
 ## ✦ activity
 
 <div align="center">
 
-<a href="https://github.com/Calius17"><img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Calius17&bg_color=14152e&title_color=f4c6d7&line=b9a9d6&point=ffffff&area_color=6b3f6e&area=true&hide_border=true&hide_title=true&radius=12&v=3" alt="Calius17's GitHub activity graph" /></a>
+<img width="100%" src="profile/activity.svg" alt="Contribution totals, streaks and weekly activity" />
+
+<img width="100%" src="profile/languages.svg" alt="Languages by code size" />
 
 </div>
 
