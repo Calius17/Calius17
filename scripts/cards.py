@@ -10,7 +10,7 @@ BG, LINE, PINK, TEXT, DIM = "#14152e", "#2d2250", "#f4c6d7", "#d6cdea", "#9d93bf
 ABOUT = {
     "invoiceproof": "AI document intelligence for invoices and receipts: OCR, exact math checks, duplicate detection and human review.",
     "Dualkey": "Two-person payment approval demo against voice-clone fraud, with TOTP and a hash-chained audit log.",
-    "Porfolio": "My portfolio at taturag.me: a Japanese sea shrine with a day and night cycle, built with Astro.",
+    "Portfolio": "My portfolio at taturag.me: a Japanese sea shrine with a day and night cycle, built with Astro.",
     "Movie-Orbit": "Movie tracker with reviews, recommendations, viewing analytics and real-time watch parties.",
 }
 DEMOS = {"invoiceproof": "https://drive.google.com/file/d/11mVdCYch2aT3KEKl3cPb-43QYe-9C2nT/view"}
@@ -156,7 +156,7 @@ def projects(pins):
     cells = []
     for i, repo in enumerate(pins, 1):
         name = repo["name"]
-        title = {"invoiceproof": "InvoiceProof", "Porfolio": "Portfolio", "Dualkey": "DualKey"}.get(name, name)
+        title = {"invoiceproof": "InvoiceProof", "Portfolio": "Portfolio", "Dualkey": "DualKey"}.get(name, name)
         body = text(22, 34, title, 17, PINK, 700)
         about = repo["description"] or ABOUT.get(name, "")
         for row, line in enumerate(textwrap.wrap(about, 56, max_lines=3, placeholder=" …")):
