@@ -19,7 +19,7 @@
 
 ## ✦ about
 
-Software engineer and CSE undergraduate (Software Engineering major, AI minor), focused on backend and full-stack development.
+Software engineer and CSE undergraduate (Software Engineering major, AI minor), building full-stack, backend and applied AI products.
 
 ```
 name       Tanvin Adnan Turag
@@ -36,22 +36,25 @@ location   Dhaka, Bangladesh
 <div align="center">
 
 **languages**<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,py,html,css&theme=dark" alt="ts,js,py,html,css" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,cpp,java,rust,html,css&theme=dark" alt="ts,js,py,cpp,java,rust,html,css" />
 
 **frontend**<br/>
 <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,vite&theme=dark" alt="react,nextjs,redux,tailwind,materialui,vite" />
 
 **backend & data**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask,postgres,supabase,prisma,mongodb,sqlite&theme=dark" alt="nodejs,express,flask,postgres,supabase,prisma,mongodb,sqlite" />
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,flask,postgres,redis,supabase,prisma,mongodb,sqlite&theme=dark" alt="fastapi,nodejs,express,flask,postgres,redis,supabase,prisma,mongodb,sqlite" />
 
 **cloud, tools & AI**<br/>
-<img src="https://skillicons.dev/icons?i=docker,aws,vercel,linux,git,githubactions,sklearn,vitest&theme=dark" alt="docker,aws,vercel,linux,git,githubactions,sklearn,vitest" />
+<img src="https://skillicons.dev/icons?i=docker,nginx,aws,vercel,linux,git,githubactions,opencv,sklearn,vitest&theme=dark" alt="docker,nginx,aws,vercel,linux,git,githubactions,opencv,sklearn,vitest" />
 
-<sub>also: SQL · Oracle Cloud · pytest · Playwright · Gemini API · RBAC · TOTP/MFA</sub>
+<sub>also: SQL · SQLAlchemy · pgvector · RQ · Tesseract OCR · RAG · Gemini, Claude & OpenAI APIs · Oracle Cloud · pytest · Playwright · RBAC · TOTP/MFA</sub>
 
 </div>
 
 ## ✦ projects
+
+**[invoiceproof](https://github.com/Calius17/invoiceproof)** · AI document intelligence for invoices and receipts: OCR and Gemini extraction, exact arithmetic checks, duplicate detection, hybrid search and human review. 99.81% header-field accuracy on a synthetic evaluation set.
+`Python` `FastAPI` `PostgreSQL/pgvector` `Redis` `React` `Docker`
 
 **[DualKey](https://github.com/Calius17/Dualkey)** · two-person approval demo against AI voice-clone payment fraud, with TOTP, signed single-use tokens, anomaly flags and a hash-chained audit log.
 `Python` `Flask` `scikit-learn` `pytest`
