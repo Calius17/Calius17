@@ -49,7 +49,6 @@ location   Dhaka, Bangladesh
 
 </div>
 <!-- projects:end -->
-
 ## ✦ activity
 
 <div align="center">
